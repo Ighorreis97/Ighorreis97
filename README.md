@@ -12,10 +12,12 @@ Before engineering, I competed internationally as a professional tennis player a
 
 ## Selected projects
 
+Start with any project below to explore its implementation, technical decisions, results and supporting documentation.
+
 | Project | What I worked on | Technologies |
 | --- | --- | --- |
-| [DTEK-V Embedded Image Processing](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System) | Collaborative bare-metal image-processing application with 12 filters, hardware controls and performance instrumentation. | C, RISC-V, embedded systems |
-| [Algorithms & Data Structures in C](https://github.com/Ighorreis97/railway-routing) | 13 engineering experiments covering algorithms, memory management, benchmarking and shortest-path routing. Original reports, code excerpts and graphs included. | C, algorithms, performance analysis |
+| [DTEK-V Embedded Image Processing](https://github.com/Ighorreis97/dtek-v-image-processing) | Collaborative bare-metal image-processing application with 12 filters, hardware controls and performance instrumentation. | C, RISC-V, embedded systems |
+| [Algorithms & Data Structures in C](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c) | 13 engineering experiments covering algorithms, memory management, benchmarking and shortest-path routing. Original reports, code excerpts and graphs included. | C, algorithms, performance analysis |
 | [University Workload Database](https://github.com/Ighorreis97/university-workload-database) | Collaborative 14-table relational database with synthetic scalability testing and query optimization. | PostgreSQL, SQL, database design |
 | [Microphone PCB Design](https://github.com/Ighorreis97/microphone-pcb-design) | Personal two-layer microphone preamplifier PCB project, from layout to fabrication. Assembly and electrical testing pending. | KiCad, analog electronics, Gerber |
 | [Electronics & Digital Design](https://github.com/Ighorreis97/electronics-and-digital-design) | Circuit simulation, breadboard experiments, digital logic and frequency-response measurements. | QUCS, Logisim, PicoScope |
@@ -25,7 +27,7 @@ Before engineering, I competed internationally as a professional tennis player a
 
 | Embedded image processing | Independent PCB design |
 | :---: | :---: |
-| [![Image processing demonstration](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System/raw/main/charizard-outline-comparison.jpg)](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System) | [![Full microphone PCB layout](https://github.com/Ighorreis97/microphone-pcb-design/raw/main/images/pcb.png)](https://github.com/Ighorreis97/microphone-pcb-design) |
+| [![Image processing demonstration](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/main/charizard-outline-comparison.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing) | [![Full microphone PCB layout](https://raw.githubusercontent.com/Ighorreis97/microphone-pcb-design/main/images/pcb.png)](https://github.com/Ighorreis97/microphone-pcb-design) |
 | Actual DTEK-V hardware demonstration | KiCad layout of the fabricated board |
 
 ## Technical foundation
@@ -48,4 +50,4 @@ I am looking for opportunities to contribute to engineering teams, learn from ex
 
 ## Connect
 
-[GitHub repositories](https://github.com/Ighorreis97/?tab=repositories)
+[Browse all repositories](https://github.com/Ighorreis97?tab=repositories)
