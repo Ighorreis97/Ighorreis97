@@ -1,0 +1,51 @@
+# Ighor Halmenschlager Reis
+
+**ICT Engineering Student at KTH Royal Institute of Technology | Former Professional Tennis Player**
+
+Stockholm, Sweden · Open to summer 2027 internships and student engineering opportunities
+
+## About me
+
+I am an Information and Communication Technology engineering student interested in understanding how hardware, software and data work together to solve practical problems. I enjoy analyzing alternatives, making decisions, building solutions and evaluating their performance.
+
+Before engineering, I competed internationally as a professional tennis player and worked as a tennis coach. That experience developed my discipline, adaptability, communication and ability to make decisions under pressure. I bring the same mindset to technical challenges: learn continuously, test assumptions and improve through feedback.
+
+## Selected projects
+
+| Project | What I worked on | Technologies |
+| --- | --- | --- |
+| [DTEK-V Embedded Image Processing](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System) | Collaborative bare-metal image-processing application with 12 filters, hardware controls and performance instrumentation. | C, RISC-V, embedded systems |
+| [Algorithms & Data Structures in C](https://github.com/Ighorreis97/railway-routing) | 13 engineering experiments covering algorithms, memory management, benchmarking and shortest-path routing. Original reports, code excerpts and graphs included. | C, algorithms, performance analysis |
+| [University Workload Database](https://github.com/Ighorreis97/university-workload-database) | Collaborative 14-table relational database with synthetic scalability testing and query optimization. | PostgreSQL, SQL, database design |
+| [Microphone PCB Design](https://github.com/Ighorreis97/microphone-pcb-design) | Personal two-layer microphone preamplifier PCB project, from layout to fabrication. Assembly and electrical testing pending. | KiCad, analog electronics, Gerber |
+| [Electronics & Digital Design](https://github.com/Ighorreis97/electronics-and-digital-design) | Circuit simulation, breadboard experiments, digital logic and frequency-response measurements. | QUCS, Logisim, PicoScope |
+| [IMDb PostgreSQL Practice](https://github.com/Ighorreis97/imdb-postgresql-practice) | Course-based data ingestion and SQL exploration of a large relational dataset. | PostgreSQL, SQL |
+
+## Project highlights
+
+| Embedded image processing | Independent PCB design |
+| :---: | :---: |
+| [![Image processing demonstration](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System/raw/main/charizard-outline-comparison.jpg)](https://github.com/Ighorreis97/DTEK-V_Embedded_Image_Processing_System) | [![Full microphone PCB layout](https://github.com/Ighorreis97/microphone-pcb-design/raw/main/images/pcb.png)](https://github.com/Ighorreis97/microphone-pcb-design) |
+| Actual DTEK-V hardware demonstration | KiCad layout of the fabricated board |
+
+## Technical foundation
+
+| Area | Coursework and project experience |
+| --- | --- |
+| Programming | C, Java, SQL, RISC-V assembly |
+| Algorithms | Searching, sorting, data structures, graph traversal, shortest paths, complexity analysis |
+| Data systems | PostgreSQL, relational modeling, normalization, query analysis and indexing |
+| Hardware and embedded systems | Memory-mapped I/O, digital logic, analog circuits, PCB layout and manufacturing exports |
+| Tools | Git, KiCad, QUCS, Logisim, PicoScope, PostgreSQL, Astah |
+
+## What I am interested in
+
+- Systems engineering and hardware–software integration
+- Data engineering, analytical problem-solving and performance optimization
+- Technology development and the connection between engineering decisions and real-world outcomes
+
+I am looking for opportunities to contribute to engineering teams, learn from experienced colleagues and build practical technical experience while completing my degree.
+
+## Connect
+
+[GitHub repositories](https://github.com/Ighorreis97/?tab=repositories)
