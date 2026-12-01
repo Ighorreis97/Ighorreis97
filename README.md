@@ -30,6 +30,17 @@ Start with any project below to explore its implementation, technical decisions,
 | [![Image processing demonstration](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/main/charizard-outline-comparison.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing) | [![Full microphone PCB layout](https://raw.githubusercontent.com/Ighorreis97/microphone-pcb-design/main/images/pcb.png)](https://github.com/Ighorreis97/microphone-pcb-design) |
 | Actual DTEK-V hardware demonstration | KiCad layout of the fabricated board |
 
+## Engineering results
+
+I am particularly interested in how design and implementation choices affect performance and scalability. These experiments illustrate that interest across programming and data systems.
+
+| Algorithms & data structures | Database systems |
+| :---: | :---: |
+| [![Queue optimization benchmark](https://raw.githubusercontent.com/Ighorreis97/algorithms-and-data-structures-in-c/main/06-queues/visual.svg)](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c/tree/main/06-queues) | [![Database query optimization benchmark](https://raw.githubusercontent.com/Ighorreis97/university-workload-database/main/docs/query-performance.svg)](https://github.com/Ighorreis97/university-workload-database) |
+| **Design choice:** adding a tail pointer reduces enqueue complexity from O(n) to O(1), improving scalability. | **Performance optimization:** indexing and materialized views reduced query execution times by up to 37.9× in our group benchmark. |
+
+The graphs visualize measurements from the original coursework reports. Select either graph to explore the implementation, results and engineering trade-offs.
+
 ## Technical foundation
 
 | Area | Coursework and project experience |
