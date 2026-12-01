@@ -6,19 +6,20 @@ Stockholm, Sweden · Open to summer 2027 internships and student engineering opp
 
 ## About me
 
-I am an Information and Communication Technology engineering student interested in understanding how hardware, software and data work together to solve practical problems. I enjoy analyzing alternatives, making decisions, building solutions and evaluating their performance.
+I am an Information and Communication Technology engineering student interested in understanding how hardware, software and data work together to solve practical problems. I enjoy analyzing alternatives, making decisions, building solutions and evaluating their performance. I am also interested in how those same principles apply to business strategy, operational improvement and technology-driven value creation.
 
 Before engineering, I competed internationally as a professional tennis player and worked as a tennis coach. That experience developed my discipline, adaptability, communication and ability to make decisions under pressure. I bring the same mindset to technical challenges: learn continuously, test assumptions and improve through feedback.
 
 ## Selected projects
 
-Start with any project below to explore its implementation, technical decisions, results and supporting documentation.
+Explore the projects below for engineering implementations, analytical decisions, measurable outcomes and supporting documentation.
 
 | Project | What I worked on | Technologies |
 | --- | --- | --- |
 | [DTEK-V Embedded Image Processing](https://github.com/Ighorreis97/dtek-v-image-processing) | Collaborative bare-metal image-processing application with 12 filters, hardware controls and performance instrumentation. | C, RISC-V, embedded systems |
 | [Algorithms & Data Structures in C](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c) | 13 engineering experiments covering algorithms, memory management, benchmarking and shortest-path routing. Original reports, code excerpts and graphs included. | C, algorithms, performance analysis |
 | [University Workload Database](https://github.com/Ighorreis97/university-workload-database) | Collaborative 14-table relational database with synthetic scalability testing and query optimization. | PostgreSQL, SQL, database design |
+| [LiftOff — Business Strategy & Optimization](https://github.com/Ighorreis97/business-R-D-simulation) | **Top 1% of my class** in KTH's individual Hubro simulation; grew simulated equity from $200K to $6.49M (**32×** initial equity). | Business strategy, financial analysis, decision-making |
 | [Microphone PCB Design](https://github.com/Ighorreis97/microphone-pcb-design) | Personal two-layer microphone preamplifier PCB project, from layout to fabrication. Assembly and electrical testing pending. | KiCad, analog electronics, Gerber |
 | [Electronics & Digital Design](https://github.com/Ighorreis97/electronics-and-digital-design) | Circuit simulation, breadboard experiments, digital logic and frequency-response measurements. | QUCS, Logisim, PicoScope |
 | [IMDb PostgreSQL Practice](https://github.com/Ighorreis97/imdb-postgresql-practice) | Course-based data ingestion and SQL exploration of a large relational dataset. | PostgreSQL, SQL |
@@ -41,6 +42,14 @@ I am particularly interested in how design and implementation choices affect per
 
 The graphs visualize measurements from the original coursework reports. Select either graph to explore the implementation, results and engineering trade-offs.
 
+## Business strategy & performance
+
+[![LiftOff business simulation — top 1% of class and 32× initial equity](https://raw.githubusercontent.com/Ighorreis97/business-R-D-simulation/main/images/liftoff-highlights.svg)](https://github.com/Ighorreis97/business-R-D-simulation)
+
+**Top 1% of my class · 32× initial equity · 4th overall by total equity.** In KTH's individual Hubro Business Simulation, I managed LiftOff over 12 business quarters, increasing simulated company equity from $200,000 to $6,491,893. The case study compares financial and operational outcomes, with the final ranking documented by the Hubro results. The top-1% figure is relative to the 423-student course cohort.
+
+[Explore the business case study and performance analysis →](https://github.com/Ighorreis97/business-R-D-simulation)
+
 ## Technical foundation
 
 | Area | Coursework and project experience |
@@ -55,10 +64,11 @@ The graphs visualize measurements from the original coursework reports. Select e
 
 - Systems engineering and hardware–software integration
 - Data engineering, analytical problem-solving and performance optimization
-- Technology development and the connection between engineering decisions and real-world outcomes
+- Business strategy, operational improvement and the connection between technical decisions and business outcomes
+- Technology development that creates meaningful real-world value
 
-I am looking for opportunities to contribute to engineering teams, learn from experienced colleagues and build practical technical experience while completing my degree.
+I am looking for opportunities to contribute to engineering and business-oriented teams, learn from experienced colleagues and make a positive difference while completing my degree.
 
 ## Connect
 
-[Browse all repositories](https://github.com/Ighorreis97?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/ighorhreis/) · [Browse all repositories](https://github.com/Ighorreis97?tab=repositories)
