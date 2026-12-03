@@ -10,7 +10,9 @@ I am an Information and Communication Technology engineering student interested 
 
 Before transitioning into engineering, I spent over a decade in competitive and professional tennis, competing in more than 30 countries, and gained over five years of coaching experience, including coaching elite players in Sweden. Managing an international athletic career developed my discipline, adaptability, analytical decision-making and ownership of continuous improvement. Coaching strengthened my leadership, communication and ability to develop others.
 
-I now bring that professional mindset to engineering: analyze problems, test assumptions, learn from feedback and improve performance. I am early in my technical career, but bring years of professional experience to collaborative teams.
+The pursuit of excellence is the common thread between my athletic career and my journey into technology. In tennis, I learned to embrace difficult challenges, break down complex problems, measure performance and continuously refine my approach. I bring the same mindset to ICT and engineering: understand how systems work, test assumptions and look for ways to make solutions more effective. I am early in my technical career, but I bring years of professional experience and a genuine appetite for learning.
+
+Beyond personal achievement, I want my work to serve a meaningful purpose. I am motivated by opportunities to tackle complex problems, contribute to something larger than myself and use technology to create a positive impact on people and society. For me, excellence is not only about how well something is done, but also about why it matters.
 
 ## Selected projects
 
