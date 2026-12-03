@@ -8,7 +8,9 @@ Stockholm, Sweden · Open to summer 2027 internships and student engineering opp
 
 I am an Information and Communication Technology engineering student interested in understanding how hardware, software and data work together to solve practical problems. I enjoy analyzing alternatives, making decisions, building solutions and evaluating their performance. I am also interested in how those same principles apply to business strategy, operational improvement and technology-driven value creation.
 
-Before engineering, I competed internationally as a professional tennis player and worked as a tennis coach. That experience developed my discipline, adaptability, communication and ability to make decisions under pressure. I bring the same mindset to technical challenges: learn continuously, test assumptions and improve through feedback.
+Before transitioning into engineering, I spent over a decade in competitive and professional tennis, competing in more than 30 countries, and gained over five years of coaching experience, including coaching elite players in Sweden. Managing an international athletic career developed my discipline, adaptability, analytical decision-making and ownership of continuous improvement. Coaching strengthened my leadership, communication and ability to develop others.
+
+I now bring that professional mindset to engineering: analyze problems, test assumptions, learn from feedback and improve performance. I am early in my technical career, but bring years of professional experience to collaborative teams.
 
 ## Selected projects
 
