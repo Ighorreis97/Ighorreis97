@@ -1,84 +1,38 @@
 # Ighor Halmenschlager Reis
 
-**ICT Engineering Student at KTH Royal Institute of Technology | Former Professional Tennis Player**
+I'm a second-year Information and Communication Technology student at KTH in Stockholm. I like finding out what makes a program faster, testing that idea and showing the result. Before KTH, I spent more than a decade in competitive and professional tennis, competed in 30+ countries and coached for 5+ years.
 
-Stockholm, Sweden · Open to summer 2027 internships and student engineering opportunities
-
-## About me
-
-Second-year ICT engineering student at KTH, building software, data and embedded systems with an interest in performance optimization and technology strategy. I enjoy understanding complex problems, comparing approaches and turning ideas into practical improvements.
-
-Before engineering, I spent over a decade in competitive and professional tennis across 30+ countries, independently managing my career. More than five years of coaching, including elite-player training in Sweden, strengthened my communication, leadership and ability to develop others. I bring that experience to engineering: disciplined execution, adaptability, curiosity and continuous improvement.
-
-**Selected results**
-
-| Database optimization | Business strategy | Embedded engineering |
-| :---: | :---: | :---: |
-| **37.9×** maximum query speedup in a group benchmark | **Top 1%** relative to a 423-student course cohort; simulated equity reached **32.46×** its initial value | **12** selectable image-processing operations tested on physical RISC-V hardware |
-
-I am looking for summer 2027 internships and student opportunities where I can learn, contribute and use technology to create meaningful impact.
+**Open to summer 2027 internships in software, data and embedded systems.**
 
 [LinkedIn](https://www.linkedin.com/in/ighorhreis/) · [All repositories](https://github.com/Ighorreis97?tab=repositories)
 
 ## Selected projects
 
-Explore the projects below for engineering implementations, analytical decisions, measurable outcomes and supporting documentation.
+### [Image Filters on a RISC-V Board](https://github.com/Ighorreis97/dtek-v-image-processing)
 
-| Project | What I worked on | Technologies |
-| --- | --- | --- |
-| [DTEK-V Embedded Image Processing](https://github.com/Ighorreis97/dtek-v-image-processing) | Collaborative bare-metal image-processing application with 12 selectable operations, hardware controls and performance instrumentation. | C, RISC-V, embedded systems |
-| [Algorithms & Data Structures in C](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c) | 13 engineering experiments covering algorithms, memory management, benchmarking and shortest-path routing. Original reports, code excerpts and graphs included. | C, algorithms, performance analysis |
-| [University Workload Database](https://github.com/Ighorreis97/university-workload-database) | Collaborative 14-table relational database with synthetic scalability testing and query optimization. | PostgreSQL, SQL, database design |
-| [LiftOff — Business Strategy & Optimization](https://github.com/Ighorreis97/business-R-D-simulation) | **Top 1% relative to the course cohort** in KTH's individual Hubro simulation; grew simulated equity from $200K to $6.49M (**32.46×** initial equity). | Business strategy, financial analysis, decision-making |
-| [Microphone PCB Design](https://github.com/Ighorreis97/microphone-pcb-design) | Personal two-layer microphone preamplifier PCB project, from layout to fabrication. Assembly and electrical testing pending. | KiCad, analog electronics, Gerber |
-| [Electronics & Digital Design](https://github.com/Ighorreis97/electronics-and-digital-design) | Circuit simulation, breadboard experiments, digital logic and frequency-response measurements. | QUCS, Logisim, PicoScope |
-| [IMDb PostgreSQL Practice](https://github.com/Ighorreis97/imdb-postgresql-practice) | Course-based data ingestion and SQL exploration of a large relational dataset. | PostgreSQL, SQL |
+We built an embedded C application with **12 image operations** running on the DTEK-V board. I implemented filters and explored ways to chain them. [Raghav Vijay](https://github.com/raghav-vjay) and I tested the system on physical hardware.
 
-## Project highlights
+[![A preview of the native filter demo showing the original image, emboss, Sobel edge detection and thresholding](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/main/docs/images/filter-preview.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing#all-12-filters-on-one-image)
 
-| Embedded image processing | Independent PCB design |
-| :---: | :---: |
-| [![Image processing demonstration](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/main/charizard-outline-comparison.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing) | [![Full microphone PCB layout](https://raw.githubusercontent.com/Ighorreis97/microphone-pcb-design/main/images/pcb.png)](https://github.com/Ighorreis97/microphone-pcb-design) |
-| Actual DTEK-V hardware demonstration | KiCad layout of the fabricated board |
+[See all 12 outputs](https://github.com/Ighorreis97/dtek-v-image-processing#all-12-filters-on-one-image) · [Run the C filters on your computer](https://github.com/Ighorreis97/dtek-v-image-processing#run-the-gallery) · [View the original board results](https://github.com/Ighorreis97/dtek-v-image-processing#output-from-the-physical-board)
 
-## Engineering results
+### [University Teaching Workload Database](https://github.com/Ighorreis97/university-workload-database)
 
-I am particularly interested in how design and implementation choices affect performance and scalability. These experiments illustrate that interest across programming and data systems.
+My team built a PostgreSQL database for course planning and reporting. In our benchmark with **one million synthetic allocation rows**, a query that flags teachers above an assignment threshold went from **417 ms to 11 ms** with a materialized view and index.
 
-| Algorithms & data structures | Database systems |
-| :---: | :---: |
-| [![Queue optimization benchmark](https://raw.githubusercontent.com/Ighorreis97/algorithms-and-data-structures-in-c/main/06-queues/visual.svg)](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c/tree/main/06-queues) | [![Database query optimization benchmark](https://raw.githubusercontent.com/Ighorreis97/university-workload-database/main/docs/query-performance.svg)](https://github.com/Ighorreis97/university-workload-database) |
-| **Design choice:** adding a tail pointer reduces enqueue complexity from O(n) to O(1), improving scalability. | **Performance optimization:** indexing and materialized views reduced query execution times by up to 37.9× in our group benchmark. |
+[See the query benchmarks](https://github.com/Ighorreis97/university-workload-database#performance-results) · [Read about the Java/JDBC extension](https://github.com/Ighorreis97/university-workload-database/tree/main/Task3)
 
-The graphs visualize measurements from the original coursework reports. Select either graph to explore the implementation, results and engineering trade-offs.
+### [C Algorithms and Rail Routing](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c)
 
-## Business strategy & performance
+I used Dijkstra's algorithm to query the fastest Malmö–Kiruna route in **4.5 µs** on a 139-city rail graph in a course benchmark. The collection also shows how adding a tail pointer reduces linked-queue insertion from **O(n) to O(1)**.
 
-[![LiftOff business simulation — top 1% of class and 32× initial equity](https://raw.githubusercontent.com/Ighorreis97/business-R-D-simulation/main/images/liftoff-highlights.svg)](https://github.com/Ighorreis97/business-R-D-simulation)
+[See the routing report](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c/tree/main/13-dijkstra) · [Run the queue demo](https://github.com/Ighorreis97/algorithms-and-data-structures-in-c/tree/main/06-queues#run-the-queue-demo)
 
-**Top 1% relative to the course cohort · 32.46× initial equity · 4th overall by total equity.** In KTH's individual Hubro Business Simulation, I managed LiftOff over 12 business quarters, increasing simulated company equity from $200,000 to $6,491,893. The case study compares financial and operational outcomes, with the final ranking documented by the Hubro results. The top-1% figure is relative to the 423-student course cohort.
+## More work
 
-[Explore the business case study and performance analysis →](https://github.com/Ighorreis97/business-R-D-simulation)
-
-## Technical foundation
-
-| Area | Coursework and project experience |
+| Project | Result |
 | --- | --- |
-| Programming | C, Java, SQL, RISC-V assembly |
-| Algorithms | Searching, sorting, data structures, graph traversal, shortest paths, complexity analysis |
-| Data systems | PostgreSQL, relational modeling, normalization, query analysis and indexing |
-| Hardware and embedded systems | Memory-mapped I/O, digital logic, analog circuits, PCB layout and manufacturing exports |
-| Tools | Git, KiCad, QUCS, Logisim, PicoScope, PostgreSQL, Astah |
-
-## What I am interested in
-
-- Systems engineering and hardware–software integration
-- Data engineering, analytical problem-solving and performance optimization
-- Business strategy, operational improvement and the connection between technical decisions and business outcomes
-- Technology development that creates meaningful real-world value
-
-I am looking for opportunities to contribute to engineering and business-oriented teams, learn from experienced colleagues and make a positive difference while completing my degree.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ighorhreis/) · [Browse all repositories](https://github.com/Ighorreis97?tab=repositories)
+| [Microphone preamplifier PCB](https://github.com/Ighorreis97/microphone-pcb-design) | I routed a two-layer board in KiCad and had it fabricated. Assembly and electrical testing are next. |
+| [Electronics and digital logic](https://github.com/Ighorreis97/electronics-and-digital-design) | Built a finite-state machine on a breadboard, modeled it in Logisim and measured analog filter responses in other labs. |
+| [LiftOff business simulation](https://github.com/Ighorreis97/business-R-D-simulation) | Finished 4th by equity, in the top 1% relative to the 423-student course cohort. Simulated equity reached 32.46× its starting value over 12 quarters. |
+| [IMDb data exploration](https://github.com/Ighorreis97/imdb-postgresql-practice) | Loaded and queried IMDb datasets in PostgreSQL to practice joins, aggregation and query analysis. |
