@@ -12,7 +12,7 @@ I'm a second-year Information and Communication Technology student at KTH in Sto
 
 We built an embedded C application with **12 image operations** running on the DTEK-V board. I implemented filters and explored ways to chain them. [Raghav Vijay](https://github.com/raghav-vjay) and I tested the system on physical hardware.
 
-[![A preview of the native filter demo showing the original image, emboss, Sobel edge detection and thresholding](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/main/docs/images/filter-preview.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing#all-12-filters-on-one-image)
+[![The original cat image beside the emboss, Sobel edge detection and threshold outputs](https://raw.githubusercontent.com/Ighorreis97/dtek-v-image-processing/4ad277169216c5904c1c2ce08aed68fef8a25e7b/docs/images/filter-preview.jpg)](https://github.com/Ighorreis97/dtek-v-image-processing#all-12-filters-on-one-image)
 
 [See all 12 outputs](https://github.com/Ighorreis97/dtek-v-image-processing#all-12-filters-on-one-image) · [Run the C filters on your computer](https://github.com/Ighorreis97/dtek-v-image-processing#run-the-gallery) · [View the original board results](https://github.com/Ighorreis97/dtek-v-image-processing#output-from-the-physical-board)
 
